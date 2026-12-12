@@ -20,9 +20,7 @@ There is a particular distance between an immigrant's working life and the life 
 
 The cousins' plan for a restaurant offered a different possibility. If the business succeeded, Jacky would be working for something he and Jimmy owned. They had already tried one product. They had discussed the difficulty of operating their own kitchen. They had acquired equipment. In an account of a meeting with Jimmy after Jacky's death, New York mayor Zohran Mamdani said that the cousins' kitchen equipment was still there, bought for the restaurant they hoped to open. The mayor described being surrounded by the objects of that unfinished project. [1][4]
 
-The equipment matters because it makes the dream less abstract. A restaurant was not merely a phrase relatives offered to reporters after a death. The cousins had cooked together, sold food together, and bought things for a future venture. They had worked through some of the unglamorous questions of how to begin. Their plan was still uncertain, as most small-business plans are. It also had a history, however brief, and material evidence of their intention.
-
-Jacky was still learning. Jimmy told the Associated Press that his cousin wanted to return to China to study more dishes before trying to expand their operation. He intended to work again in New York and save enough to buy a vehicle. The plan had several steps, and none was guaranteed to work. That was how Jimmy remembered the future they had been discussing: not as an inevitable success, but as a demanding enterprise for which Jacky kept urging him to prepare. [1]
+The purchased equipment made their plan tangible. The cousins had already cooked and sold food together, and they knew how much remained to be done before they could open a restaurant.
 
 In the public photographs circulated after his death, Jacky appears as a man whose face the city had scarcely known before the attack. To his family he was not an image on a poster or a name in a headline. He was the relative whose calls, earnings, and decisions connected a life in New York to people in China. To Jimmy he was also a partner in an unfinished venture. The two relationships overlapped in a single working day: Jacky cooked to support the people who depended on him, while trying to build something that might change the terms of that work.
 
@@ -50,13 +48,7 @@ The news reports that followed necessarily compressed those nine days into a few
 
 ***
 
-In the days after the death, journalists sought out Jimmy because he could tell them who Jacky had been before the subway attack. His recollections moved away from the platform and toward the kitchen. The cousins had started with *changfen*. Customers had liked the food. The profits had been small. Jacky wanted to learn more dishes. They needed a vehicle. They knew the hours could be long. [1]
-
 These were not the details that first made the story national news. The public had encountered Jacky through violence: a man attacked after work, a video circulated online, a hospital death, suspects whose ages astonished many viewers. His relatives were trying to restore the parts of his life that the footage could not show.
-
-Jimmy's recollections were specific enough to resist easy simplification. Jacky had not come to New York with a restaurant already waiting for him. He had not yet escaped the exhausting shifts that support so many food-service businesses. He was doing that work while trying to prepare for a different kind of work. The modest rice-roll venture showed both initiative and limitation. People had bought what the cousins made, but two people could produce only so much food. Their ambition had grown out of a real attempt, and that attempt had shown them what was still missing.
-
-The same details explain why the loss could not be measured only in wages or years. Jacky's death ended an existing source of support for his family, but it also interrupted a series of decisions the cousins had already begun making together. The food they knew how to cook, the dishes they still wanted to learn, the vehicle they hoped to buy, and the equipment they had purchased belonged to a future that depended on Jacky being there.
 
 The public response grew quickly. A fundraising campaign organized by Jimmy drew donations from an extraordinary number of people. City officials became involved in efforts to help Jacky's family travel from China. Reports also described relatives' concern about how to tell his elderly mother what had happened. These developments brought assistance and attention, but they did not remove the family's immediate loss. Nor did they turn the unfinished restaurant into something that could be completed simply because strangers had learned its story. [2][6][7]
 
@@ -74,11 +66,9 @@ For many people who had watched the video, the ages of the accused became a sour
 
 ***
 
-On December 5, the day after Jacky died, thousands of people gathered in New York to remember him and demand accountability. They marched across the Brooklyn Bridge toward City Hall. Some carried photographs and signs; others came because his story reminded them of their own families and the ordinary work that made their lives possible. The gathering would become a story in its own right, with organizers, arguments, and questions about what justice should mean. That story belongs later. [3][9]
+On December 5, the day after Jacky died, people gathered in Brooklyn and marched across the Brooklyn Bridge toward City Hall to demand accountability. Their public response—and the questions it raised about safety and justice—would continue beyond this family’s first days of grief. [3][9]
 
-At the beginning of this one, there is a smaller image: two cousins in Brooklyn trying to sell a dish they knew how to make. The customers liked the rice rolls. The business did not yet earn enough. Jacky thought they should keep learning, keep saving, and try again with a broader menu and a vehicle. It was a plan that required more work than either cousin could count on completing quickly. [1]
-
-Jimmy told the Associated Press that he had believed in his cousin. By the time he spoke to the reporter in December, the future they had discussed had disappeared. The equipment remained. So did the memory of the food they had sold and the practical steps Jacky had wanted to take next. [1][4]
+Jimmy told the Associated Press that he had believed in his cousin. The equipment the two had bought remained, but Jacky would not be there to put it to use. [1][4]
 
 Before November 25, the subway ride home was simply one of those steps that had to be repeated. Jacky needed to finish his shift, travel back through Brooklyn, and be ready to work again. He had people to support and plans that would take longer than one season to carry out. On that Wednesday night, he boarded the train with those obligations still ahead of him.
 

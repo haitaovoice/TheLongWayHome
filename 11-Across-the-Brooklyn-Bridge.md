@@ -8,21 +8,21 @@ On Saturday, December 5, 2026, people gathered at Cadman Plaza in Brooklyn befor
 
 Zhuang represented a Brooklyn district with a substantial Chinese immigrant population. She was herself an immigrant from China, a connection she made explicit when speaking about Liang. Her public statement called for accountability in the criminal case, a hate-crime investigation, more police patrols, and better language access for immigrant families. She described a community that was frightened and angry. The demands were not all the same kind of demand. Some concerned the prosecution of particular defendants. Others concerned the everyday experience of riding the subway, the ability to understand what city officials were saying, and whether families with limited English could obtain help when something went wrong. [1]
 
-Jacky had died on December 4 from injuries sustained on his way home from work. His last journey, and the life interrupted by it, belonged to the days before the march. The people crossing the bridge were not witnesses to the attack; many had never met him. They had come to insist that the city respond to what had happened on a route thousands of workers used to get home. [1][3]
+Jacky had died the previous day. The marchers were not witnesses to the attack; many had never met him. They were asking the city to respond to a death that had shaken people who relied on the subway. [1][3]
 
-Some relatives attended. The family was not simply the subject of the demonstration; its members had to decide what they wanted to say while their grief was still new. Liang's cousin, Wu Jiming, also known as Jimmy Wu, prepared a statement for the gathering. He had known Jacky as a relative and as the person with whom he had once planned a business. The statement was read at the rally, where the family asked the crowd to seek justice without turning its anger into revenge. [2]
+Relatives attended, including Jacky’s cousin Wu Jiming, known as Jimmy Wu. A prepared family statement was read at the rally, calling for justice without revenge. [2]
 
 ## The Cousin's Words
 
 Wu's statement, reported by ABC7 New York, began with the fact that Jacky was gone. It described a man who had worked hard for his family but had not lived long enough to enjoy the future he was trying to build. The family did not ask marchers to forget what had happened. It asked them to remember why they had come. “We do not want hatred. We do not want revenge. We want love. We want justice,” Wu said in the prepared statement. The words continued with a demand that ordinary people be able to return home safely. [2]
 
-Wu had been speaking publicly for days, but at the march he was not simply providing reporters with details of his cousin's life. He was delivering a request on behalf of a family whose grief had become a public event. The statement asked listeners to think beyond the particular loss: people like Jacky would still be finishing shifts, entering stations, and traveling home after the demonstration ended. Wu's words gave the march a purpose that was immediate and limited. The family wanted accountability for Jacky's death, and it wanted others to be able to travel without fear. [2]
+The prepared statement turned the gathering toward what the family wanted from the city: accountability for Jacky’s death and safer journeys for others. Its appeal for justice without revenge was also a boundary the family placed around the public anger. [2]
 
-A large online fundraiser had been organized for the family. Reports in the days after the death described donations arriving from many people who had never met Liang. The totals rose rapidly and varied depending on the hour and date of publication. The money was intended to help those he had supported, including his mother and son. Public reports of money raised, however, do not establish how much had been disbursed, what legal arrangements governed it, or how the family would use it. Those questions belonged to the family and to records that were not yet public. [1][4]
+Donations were arriving through an online fundraiser for the family. Reported totals changed as contributions came in, and public figures alone did not establish how much had been distributed or what arrangements would govern the money. [1][4]
 
 ## What the March Asked For
 
-Zhuang's demands on December 5 reflected the way the killing had unsettled people who depended on public transit. She called for more officers on the subway, better services in the languages spoken by immigrant residents, and an investigation into whether racial hatred had played a role. She also criticized the city's response to the attack. These were the positions of an elected official and an organizer of the march, not findings by a court. [1]
+Zhuang urged more subway patrols, improved language access, and investigation of a possible racial motive. These were policy demands and requests for investigation, not findings by a court. [1]
 
 The signs carried by participants were similarly direct. “Justice for Jacky” named the man and the case. “Every New Yorker deserves to feel safe” made a broader claim about public space. The presence of American flags gave the gathering a civic language as well as a neighborhood one. People who had come to the United States to work and raise families were asking the city to recognize them as people entitled to its protection. [1]
 
@@ -52,11 +52,11 @@ No verdict had been reached by the chapter's reporting cutoff. The marchers on D
 
 The march was not the only gathering held in Liang's memory. On December 6, local television continued to report the family's statements and the investigation. In San Francisco, more than fifty people later assembled at City Hall for a vigil. The gathering there connected the New York killing to anxieties among Asian American residents on the other side of the country. The vigil showed how quickly the news had traveled and how one family’s loss had become part of another community’s conversation about safety. [2][7]
 
-Some speakers in San Francisco described the attack as an act of hate, even as New York investigators said they had not established a hate-crime motive. The vigil gave those fears a public voice; the criminal case would have to answer a narrower question about what the evidence showed. [7][5] [7]
+Some speakers in San Francisco described the attack as an act of hate, even as New York investigators said they had not established a hate-crime motive. The vigil gave those fears a public voice; the criminal case would have to answer a narrower question about what the evidence showed. [7][5]
 
 In New York, the immediate public response also included debate about policing. After the city announced more subway officers, advocates of increased enforcement pointed to the attack as a reason to expand patrols. Others questioned whether policing alone could address youth violence, mental health needs, or the conditions that bring children into the justice system. These arguments were larger than Liang's case. His family had not volunteered to become the subject of a policy debate. Their immediate concerns remained a dead relative, a child and mother overseas, and a prosecution that had not yet reached trial. [5][6]
 
-Wu's public role placed him at the intersection of those concerns. He had helped tell reporters who his cousin was, appealed for assistance, and spoken about the criminal case and the consequences of juvenile law. Each task required a different kind of public explanation. He had become a public voice for his family at the very moment they were facing a private loss. [1][4]
+Wu had become a public voice for the family while criminal proceedings were still in their earliest stages. He could ask for accountability, but neither he nor the demonstrators could determine the court’s eventual findings. [1][4]
 
 ## After the Crossing
 
@@ -64,8 +64,7 @@ The march gave the family a public occasion to speak, but it did not give the ca
 
 Wu's prepared words at the rally did not ask the crowd to settle those questions on its own. He asked for justice without revenge. It was a request made while prosecutors were still distinguishing the alleged actions of the defendants, and while investigators had not established a hate-crime motive. The difference between what a family could demand in public and what a court could prove remained unresolved when the march ended. [2][5][6]
 
-Before Jacky's death, he and Wu had kept equipment for the food business they hoped to build together. By the time Wu spoke at the march, the unused equipment marked something no demonstration could restore. He could still ask the city to protect the people traveling home after work. Jacky would not be among them. [4]
-
+When the crowd dispersed, the family’s requests remained: a fair accounting of what happened, meaningful help for those left behind, and safer travel for people whose work ended late. The march had made those requests visible. It could not answer them on its own. [2][4]
 
 ---
 
