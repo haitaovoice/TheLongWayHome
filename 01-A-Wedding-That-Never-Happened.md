@@ -8,8 +8,6 @@ These were not the extravagant ambitions of people who had already secured every
 
 The wedding was scheduled for June 28. On June 19, friends took Vincent out to celebrate his approaching marriage. Four days later, on June 23, he died of injuries inflicted during that night out. Instead of gathering for the wedding, the people who had expected to celebrate it gathered for his funeral. [1][3]
 
-The distance between those two gatherings—one planned and one forced upon the family—became the defining public fact of Vincent Chin's death. But the wedding had mattered long before it became the measure of what was lost.
-
 ## A Son in Detroit
 
 Vincent Jen Chin was born in Guangdong Province, China, on May 18, 1955. For the first years of his life he lived in an orphanage. In 1961, when he was six, he was adopted by Lily and Bing Hing Chin, also known as David or C. W. Hing, a Chinese American couple living in Michigan. David had served in the United States Army during World War II. Lily had come to the United States after the war under legislation that allowed American servicemen to bring foreign-born wives into the country. Their family was formed across the Pacific and then settled in the industrial Midwest. [1][3]
@@ -20,17 +18,15 @@ Vincent grew up first in Highland Park, the small city surrounded by Detroit, an
 
 It would be easy to write the first part of his life entirely as a story of immigrant sacrifice: parents who worked long hours, an adopted son who studied and found employment, a family trying to improve its circumstances. All of those elements are present in the surviving record. Yet they are not the whole person. Vincent's friendships crossed the boundaries of the Chinese community. One of his oldest friends was Gary Koivu, whom he had known since childhood. The two had met when they were six. A friendship begun at roughly the time Vincent arrived in Michigan lasted into their adult years. [2][3]
 
-The persistence of that friendship is a small but revealing piece of evidence. Public accounts of violent death often compress a person's life into a few identifiers—age, occupation, ethnicity, relationship status. Gary's place in Vincent's life points to something that cannot be captured by a résumé. Vincent had been present in other people's lives for decades. His friends knew him before his engagement, before his work in engineering, and before anyone outside their circle had reason to learn his name.
-
 Vincent's father also introduced him to an adult social world within Chinatown. According to educational materials drawing on the case's documentary archive, David took Vincent to a men's club where workers from local laundries and restaurants met, played cards, and spent time together. Vincent eventually joined the club himself. It was a connection between generations: the father's circle of fellow immigrants and the son's generation of Chinese Americans growing up in Michigan. [4]
 
-For a young man whose life would later be narrated through the hostility of strangers, the record of these familiar places matters. Highland Park was where he grew up. Oak Park was where he went to school. Ferndale was where he worked some of his restaurant shifts. Detroit's Chinatown was where his parents' community gathered. His life did not begin at a bar on the night of June 19. He had spent more than two decades making a home in the region.
+Highland Park, Oak Park, Ferndale, and Detroit’s Chinatown formed the geography of Vincent’s childhood, schooling, work, and family ties. He had spent more than two decades in the region before the night of June 19.
 
 ## The Work Ahead
 
 After high school, Vincent pursued technical education while working. He studied at the Control Data Institute and at Lawrence Technological University in Southfield. By 1980, he had found work as a draftsman with Efficient Engineering, a firm connected to the automotive and aircraft industries. In the two years before his death, according to records summarized by the Museum of Chinese in America, his work earned him two raises. He also waited tables at the Golden Star Restaurant in Ferndale and took classes in computer operations. [1][3]
 
-The combination of these commitments is more revealing than any one job title. Drafting required accuracy and a familiarity with the technical language of manufacturing. Restaurant work required a different kind of stamina, particularly when added to an existing workweek. Night school placed a further claim on his time. The record does not tell us exactly how he arranged each day's hours, and it would be misleading to invent a timetable. What it does establish is that he was working in several directions at once: earning money in the present while trying to improve the skills that might determine his future. [1][2]
+Drafting required accuracy and fluency in the technical language of manufacturing; restaurant shifts meant hours on his feet, and night classes claimed time after work. Vincent was earning a living while developing skills for an industry beginning to change. [1][2]
 
 His supervisors and coworkers remembered him as friendly, easygoing, and conscientious. The Vincent Chin Institute describes him as well liked for both his personality and his skill at work. These are the kinds of descriptions that can become generic in memorial writing. In Vincent's case, however, they sit beside specific facts: two raises at his drafting job, a second job in a restaurant, and a continued effort to learn a developing technology. [2][3]
 
@@ -43,8 +39,6 @@ That testimony from a supervisor gives the work story a useful chronology. Vince
 He was also supporting his family. David and Lily had become parents later in life, and Vincent was their only child. As he entered adulthood, he helped them financially. After David died in 1981, the responsibility became more immediate. The house Vincent and Vickie sought was not meant for just the two of them. They were planning for Lily to live there as well. [1][2]
 
 The decision gave the marriage a shape before it began. It would join two young people, but it would also preserve a household across the death of Vincent's father. In the accounts that survive, Lily was not an afterthought to the couple's plans. A room for her was part of what they were looking for.
-
-The details matter because they make the phrase *a future cut short* less abstract. Vincent had already selected a direction for his work. He had already undertaken further study. He and Vickie had already decided that their future home would accommodate his mother. Their plans were not a distant dream assigned to him by later admirers. They were decisions being made in 1982, before anyone knew that their completion was in doubt.
 
 ## Vickie
 
@@ -63,8 +57,6 @@ The *Free Press* interviewed Danny Lew, a thirty-year-old friend of Vincent's, a
 Friends would later speak about how much Vincent had looked forward to getting married. Their memories appeared in the *Detroit Free Press* on July 1, 1982, in an article titled “Slaying ends couple's dream.” The article was published after the funeral, when the expected wedding date had already passed. The Museum of Chinese in America preserves the clipping as part of the documentary record of the case. [3][6]
 
 Those interviews were given in grief. They cannot reveal everything about the relationship, and they should not be made to do so. Vickie's private life, in particular, should not be filled in with imagined conversations or thoughts. What the reporting establishes is simpler and more powerful: the wedding had been planned in detail, people close to the couple knew the arrangements, and Vincent's excitement was remembered by those who had expected to share the occasion.
-
-The wedding also represented the next step in a family story that had begun long before Vincent met Vickie. David and Lily had crossed national borders and built a livelihood in Michigan. They had adopted a child and raised him there. Vincent had grown up in the Detroit area, gone to local schools, found work, and formed friendships. Now he was about to establish a home of his own, while keeping a place for his widowed mother. His marriage would have been both a new beginning and a continuation.
 
 ## A City Under Strain
 
@@ -90,7 +82,7 @@ Ebens worked as a foreman at a Chrysler plant. His stepson, Michael Nitz, had be
 
 The testimony did not present a single uncontested version of how the fight began. Calwell described a shove and a fight in which the younger man joined. Jimmy Choi, one of Vincent's friends, offered another vantage point. He recalled the music and conversation inside the lounge, including an early remark about foreign cars. He also acknowledged that Vincent struck Ebens during the initial confrontation. That detail matters. It is possible to record Vincent's participation in the bar fight without making the later pursuit and fatal beating an inevitable consequence of it. The defense would later emphasize the first punch; prosecutors would emphasize the racial language and what happened after the men left the lounge. Both points were part of the adversarial record, and neither should be silently erased. [9][13]
 
-A courtroom transcript is not a camera. Calwell's memory was elicited by questions asked nearly two years after the event. Choi's account was likewise subject to examination and challenge. Their words provide a better basis for writing the scene than an invented continuous narrative, but they do not permit the author to occupy every corner of the room. Calwell could describe what she heard after returning from the dressing room. Choi could describe what happened among Vincent's friends. The accounts overlap in the argument and diverge in their emphasis. The chapter therefore follows what each witness said, rather than turning the two accounts into an impossible single eyewitness. [9][13]
+Calwell had been in the dressing room during part of the confrontation; Choi was with Vincent’s friends. Both testified nearly two years later, and their accounts differed in emphasis about how the fight began. Those differences matter when weighing what witnesses heard and saw, particularly the racial language attributed to Ebens and the first physical blows. [9][13]
 
 The confrontation moved outside. At some point Ebens obtained a baseball bat from his car. According to the historical reconstruction published by the National Park Service, Vincent ran, and Ebens and Nitz pursued him. The men failed to catch him on foot. They returned to the area where some of Vincent's companions remained and then continued searching by automobile. A local man later testified that the pursuers offered him twenty dollars to help find the Chinese men. The National Park Service describes the search as lasting roughly half an hour. This interval separates the original fight from the fatal attack. It was not a single continuous exchange of punches in the lounge. [1]
 
@@ -106,13 +98,9 @@ What began as a celebration of an approaching wedding had become a medical emerg
 
 Vincent was taken to Henry Ford Hospital. Surgeons operated on his head overnight. He remained on life support and never regained consciousness. Four days after the attack, on June 23, his mother and fiancée agreed to withdraw life support. He was twenty-seven years old. [1]
 
-The medical facts are stark. They leave much of the family's experience undocumented. Public sources establish the surgery, the life support, and the decision made by Lily and Vickie. They do not give a reliable hour-by-hour account of what either woman said in the hospital, what they saw when they entered his room, or how they spent the nights between June 19 and June 23. To supply those details would be to borrow the authority of nonfiction for scenes the evidence does not contain.
-
 Still, the known circumstances are sufficient to show the scale of the rupture. Lily had lost her husband in 1981. She now faced the death of her only child. Vickie, whose wedding was scheduled for June 28, was asked to confront the end of the life she had planned with him. The house they had been seeking, the space reserved for Lily, the wedding outfits, the honeymoon: none of these arrangements could proceed as intended. [1][2][3]
 
 The calendar made the loss impossible to separate from the preparations. Vincent died on Wednesday, June 23. The wedding was to take place the following Monday. The funeral came instead. Brian Flanigan’s July 1 *Detroit Free Press* story placed the two events beside each other: the wedding had been scheduled for Monday, June 28, and Vincent was buried on Tuesday, June 29. The report appeared while the family’s planned week of celebration was still passing. [6][10]
-
-The dates are more than a literary contrast. They are how the family and its friends experienced the days. The occasion for which people had arranged to gather was overtaken by another gathering, one that no one had anticipated when the invitations were sent.
 
 ## The Guests
 
@@ -125,10 +113,6 @@ Curtis's memory helps restore the scale of the community. The Chinese American p
 The grief was also shared by people outside that circle. Vincent had worked with colleagues at an engineering firm, waited on customers at a restaurant, and maintained friendships formed at school. The details of who attended the funeral are not fully preserved in the sources reviewed here; it would be wrong to assign individual people to the room without evidence. But the record of his friendships and employment makes clear that the four hundred expected wedding guests were not an anonymous crowd assembled for a symbol. They were people connected to a particular young man. [2][3]
 
 A newspaper story published just after the funeral interviewed friends and people who would have become Vincent's in-laws, including Danny Lew and the engineering supervisor Gene Blair. They remembered the planned wedding and the happiness he had expected from it. That article, “Slaying ends couple's dream,” is an unusually important primary source precisely because it did not begin with the long legal history that would follow. It recorded what the couple had intended to do before the case acquired its later public meaning. [3][6]
-
-The wedding plans are often reduced to a single sentence in accounts of Vincent Chin: four hundred wedding guests attended his funeral instead. The sentence is true, but repeated alone it can become a polished expression of tragedy, detached from the people whose plans it describes. The details surrounding it return the people to view. There was Vickie, preparing two dresses for different parts of the celebration. There was a trip to Aruba, timed around her birthday. There was Lily, for whom the couple intended to make room in their home. There were friends who had known Vincent for years, and a boy in Chinatown whose family had expected to attend a wedding. [2][3][5][11]
-
-Vincent's death did not erase the life that preceded it. It interrupted work he was doing, relationships he was maintaining, and decisions he had already made. A drafting job with a record of raises; weekend restaurant work; night classes in computing; a house search that included his mother; a wedding whose arrangements were known to friends: these are not merely details to soften a violent story. They are the story of the man whose life was taken. [1][2][3]
 
 The funeral ended. The wedding date passed. The questions about the men who killed Vincent, their punishment, and the meaning of the racial language used that night would soon demand answers from his mother and from people far beyond Detroit. Those events belong to the next part of Lily Chin's story. In June 1982, before that public struggle had fully taken shape, the family had buried a son and a fiancé.
 
