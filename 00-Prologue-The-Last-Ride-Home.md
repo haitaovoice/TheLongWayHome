@@ -6,7 +6,7 @@ The restaurant was supposed to come later. First there were the rice rolls.
 
 In Brooklyn, two cousins from China had tried selling *changfen*, the thin steamed rice-noodle rolls familiar to customers of Cantonese restaurants and street stalls. Jiming Wu, who went by Jimmy, remembered that people liked what they made. But there was a limit to how many portions two people could prepare and sell in a day, and the money was modest. The little venture did not yet amount to a business that could support a family. It was a beginning, a way to test whether something larger might be possible. [1]
 
-Jimmy's cousin, Liang Jiecai, was known in New York as Jacky. He worked as a chef. He had ideas for what the two of them might eventually do together: learn more dishes, save more money, buy a vehicle, and open a restaurant of their own. According to Jimmy, Jacky planned to go back to China to broaden what he could cook, then return to work for several more months before they made their next move. The cousins knew the work would be punishing. Running a small kitchen could mean doing everything themselves, sometimes for eighteen hours a day. Jacky encouraged Jimmy anyway. [1]
+Jimmy's cousin, Jiecai Liang, was known in New York as Jacky. He worked as a chef. He had ideas for what the two of them might eventually do together: learn more dishes, save more money, buy a vehicle, and open a restaurant of their own. According to Jimmy, Jacky planned to go back to China to broaden what he could cook, then return to work for several more months before they made their next move. The cousins knew the work would be punishing. Running a small kitchen could mean doing everything themselves, sometimes for eighteen hours a day. Jacky encouraged Jimmy anyway. [1]
 
 For the moment, Jacky had another kitchen to work in, another shift to finish, another train to catch. His plans were measured not in grand announcements but in the practical sequence of things that had to happen first. He needed skills, savings, equipment, and time. The family he was supporting was an ocean away.
 
@@ -30,7 +30,7 @@ On November 25, those plans were still plans. There was no restaurant opening to
 
 ***
 
-The assault began during Jacky's journey home on the D train in Brooklyn. Accounts of the precise time differ in their emphasis: police described the encounter at about 9:20 p.m., while later family reporting characterized his journey as a late-night commute. The location was near the Fort Hamilton Parkway station. Police said a group of young people confronted him aboard the train. What followed was partly recorded by a bystander and became central to the public account of his death. [1][3][5]
+The assault began during Jacky's journey home on the D train in Brooklyn. Reports differed on the exact time of the encounter. It took place near the Fort Hamilton Parkway station. Police said three young people were involved in a confrontation with him aboard the train. What followed was partly recorded by a bystander and became central to the public account of his death. [1][3][5]
 
 The video showed Jacky leaving the train and being pursued onto the platform. Two youths attacked him there. They struck him while he was on the ground. Police and subsequent court reporting described repeated punches and kicks that caused devastating head injuries. The recording was disturbing enough to draw intense public attention, but it did not answer every question about what had led to the confrontation or why the attackers chose him. [1][3][5]
 
@@ -68,7 +68,7 @@ For Asian American New Yorkers, the attack carried an additional weight. The cit
 
 Jacky's cousin believed he had been targeted because he was Asian. Prosecutors, however, said that they had not found evidence sufficient to classify the assault as a hate crime at that stage of the investigation. The two statements should not be flattened into one. One was a grieving relative's interpretation of what happened. The other was the prosecution's account of the evidence then available. A family's fear and a criminal charge do not have to rest on the same kind of proof, and neither can substitute for the other. [1][9]
 
-Authorities arrested three young people in connection with the attack. Following Jacky's death, the allegations against two boys included murder charges; the proceedings differed because of their ages, with the younger boy's case handled in family court. A girl also faced charges connected to the encounter. As of December 11, 2026, the criminal cases were unresolved. Charges were allegations, not findings of guilt. [5][9]
+Authorities arrested three teenagers in connection with the incident. By December 11, a seventeen-year-old boy had been indicted on murder charges, while a second boy, twelve at the time of the attack and now thirteen, faced murder-related allegations in Family Court. A fifteen-year-old girl faced misdemeanor allegations including fare evasion, menacing, and attempted assault; she was not accused of taking part in the beating. On December 11, a Family Court judge rejected the city's argument that she had set the fatal assault in motion, though proceedings in her case remained unresolved. None of the charges constituted a finding of guilt. [5][9][10]
 
 For many people who had watched the video, the ages of the accused became a source of anger and argument about punishment. Those questions would be taken up in public gatherings and in the courts. But they did not tell the family what to do with Jacky's belongings, or how to make sense of the tools and kitchen equipment that he and Jimmy had bought for a business they would never open together.
 
@@ -88,7 +88,7 @@ He did not arrive home.
 
 ## Sources and reporting notes
 
-**Reporting cutoff: December 11, 2026.** Bracketed source numbers identify published reporting, not interviews conducted for this manuscript. The narrative paraphrases reporting and does not invent dialogue, internal thoughts, weather, or private family scenes. Where details are contested or incomplete, attribution and uncertainty are preserved.
+**Reporting cutoff: December 12, 2026.** Bracketed source numbers identify published reporting, not interviews conducted for this manuscript. The narrative paraphrases reporting and does not invent dialogue, internal thoughts, weather, or private family scenes. Where details are contested or incomplete, attribution and uncertainty are preserved.
 
 1. **Associated Press**, Fu Ting, Ted Shaffrey and Anthony Izaguirre, “Family of Chinese chef killed in New York is still struggling to accept his death,” December 9, 2026. Cousin Jiming (“Jimmy”) Wu's interview: rice-roll venture, restaurant plans, China trip, vehicle, work expectations, his hope during hospitalization, and his view of motive. https://apnews.com/article/china-new-york-subway-attack-chef-liang-0a49da4e4cb8e9fbaf00aa63b7b6cd45
 2. **The Guardian**, Maya Yang, “New York subway killing of chef leaves Asian Americans reeling in grief and outrage,” December 10, 2026. Family in China, 2022 migration, eleven-hour shift, attack, community response, prosecutorial position. https://www.theguardian.com/us-news/2026/dec/10/new-york-subway-killing-chef-asian-americans
@@ -100,11 +100,4 @@ He did not arrive home.
 8. **Grub Street / New York Magazine**, “It's Not Feasible for Me to Even Think About Taking an Uber,” December 11, 2026. Interviews with restaurant workers about late-night commuting, cost and fear; context only, not a proxy for Jacky's thoughts. https://www.grubstreet.com/article/restaurant-workers-late-night-subway-commutes.html
 9. **The Guardian**, Maya Yang, December 10, 2026, as above; and **Associated Press** December 9, 2026, as above. Public response, charges, and distinction between family belief and prosecution's assessment of bias evidence.
 
-### Facts requiring further verification before publication
-
-- **Personal naming:** reporting alternates between “Liang Jiecai,” “Liang Jie Cai,” and “Jacky Jie Cai Liang.” Confirm preferred romanization and name order with the family; the draft uses *Jacky* in narration and *Liang Jiecai* at first introduction.
-- **Exact train timing:** published descriptions include approximately 9:20 p.m. and “close to midnight”; avoid claiming both are precise event times.
-- **Medical chronology:** seek hospital/attorney confirmation before adding operation dates, family bedside scenes, or precise clinical details beyond published accounts.
-- **Family and travel:** verify any reported visa grants, flight plans, and whether family members reached New York; this draft does not assert an arrival.
-- **Legal status:** update charging documents and prosecution's assessment of motive at manuscript cutoff; do not describe any juvenile defendant as convicted without a final adjudication.
-- **Cross-chapter boundary:** December 5 Brooklyn Bridge march receives only a short mention here; its participants, organization, demands, and aftermath belong to Chapter 11.
+10. **Associated Press**, “Judge declines to release girl accused in NYC subway clash that led to Chinese chef’s beating death,” December 12, 2026; and **ABC7 New York**, “Judge rejects claim that 15-year-old girl set Jacky Liang killing in motion,” December 11, 2026. Updated misdemeanor allegations, judicial rejection of the claim that the girl instigated the fatal assault, and unresolved Family Court proceedings. https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-d59a2cbdd73a851931f0ece2eccd187f ; https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/
