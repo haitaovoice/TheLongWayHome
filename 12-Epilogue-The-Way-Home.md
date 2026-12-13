@@ -1,6 +1,6 @@
 # Epilogue — The Way Home
 
-When the march across the Brooklyn Bridge ended, people turned toward the rest of their day. The signs bearing Jacky Liang’s name would be put away. The family’s questions—about the investigation, about justice, about how to go on—would remain. For his relatives, the journey home was no longer an ordinary journey. Someone they loved would not be making it again.
+On December 12, people carried Jacky Liang’s photograph through streets far beyond New York. In Brooklyn, mourners returned to the subway station where he had been attacked. In Boston, demonstrators marched toward Chinatown; in Los Angeles, a crowd observed forty-two seconds of silence; in San Francisco, marchers walked from City Hall toward the waterfront. When the gatherings ended, the flowers and signs remained for a time. The family’s questions—about the investigation, about justice, about how to go on—remained too.
 
 The people in this book had lives that extended far beyond the moments when strangers came to know their names. Vincent Chin and Vickie Wong were preparing for a wedding and a future together. Vicha Ratanapakdee went out for a walk while his family expected him back. Hyun Jung Grant filled her sons’ memories with music, food, and the sound of her laughter. Vilma Kari was on her way to church when she was attacked. Each had habits, relationships, and plans that belonged to a life already in motion.
 
@@ -14,7 +14,7 @@ A familiar route helps make that hope possible. People leave a workplace, wait f
 
 No community can guarantee that nothing terrible will happen. But belonging should not depend on how someone looks, what language they speak, how long their family has lived in America, or what kind of work they do. Safety should not be a privilege granted to some neighbors and withheld from others. It is part of what people mean when they say they have made a home.
 
-Jacky’s family had been looking toward a future that would require more work and more patience. His death ended his part in it. The people who marched in his name could not change that. What they could do was insist that the lives of workers, immigrants, elders, parents, and children deserved attention before another name appeared on a sign.
+Jacky’s family had been looking toward a future that would require more work and more patience. His death ended his part in it. The people who marched in his name, first across the Brooklyn Bridge and then in cities across the country, could not change that. What they could do was insist that the lives of workers, immigrants, elders, parents, and children deserved attention before another name appeared on a sign.
 
 Each evening, people across the country gather their belongings and set off toward someone or somewhere they call home. They have errands to finish, meals to prepare, and conversations they expect to continue tomorrow. Most arrive without thinking much about the journey. That ordinary expectation is worth protecting.
 

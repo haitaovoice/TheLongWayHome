@@ -1,6 +1,6 @@
 # Chapter 11 — Across the Brooklyn Bridge
 
-*Brooklyn and Manhattan, December 2026*
+*New York and across the United States, December 2026*
 
 ## The Bridge
 
@@ -48,23 +48,31 @@ The fifteen-year-old girl's position was also legally distinct. Investigators an
 
 No verdict had been reached by the chapter's reporting cutoff. The marchers on December 5 had crossed the bridge before much of this procedural detail was known. They were demanding a response from institutions that would take months or longer to complete their work. Their signs could name the loss immediately. The courts could not responsibly reach a final judgment at the same speed. [1][6]
 
-## Across the City
+## From One City to Many
 
-The march was not the only gathering held in Liang's memory. On December 6, local television continued to report the family's statements and the investigation. In San Francisco, more than fifty people later assembled at City Hall for a vigil. The gathering there connected the New York killing to anxieties among Asian American residents on the other side of the country. The vigil showed how quickly the news had traveled and how one family’s loss had become part of another community’s conversation about safety. [2][7]
+On December 12, a week after the Brooklyn Bridge march, the demonstrations spread across the country. United Chinese Americans, a national nonprofit, called for a day of remembrance and action under the name *National Jacky Liang Day*. Its organizers assembled a schedule spanning more than a hundred events. CBS News reported that the group counted more than one hundred rallies in at least eighty-four cities across forty-five states and Canada. Those figures described the organizers’ coordinated program, not an independently verified attendance total for every location. The Associated Press reported that thousands of people attended rallies, marches, and vigils that Saturday. [8][9][10]
 
-Some speakers in San Francisco described the attack as an act of hate, even as New York investigators said they had not established a hate-crime motive. The vigil gave those fears a public voice; the criminal case would have to answer a narrower question about what the evidence showed. [7][5]
+At the Fort Hamilton Parkway subway station in Brooklyn, where Liang had been attacked, mourners held white flowers and candles. Some called out, “We are Jacky.” A photograph taken there showed a man placing a flower beside Liang’s portrait. Elsewhere in New York, marchers headed toward City Hall. The subway platform and the civic gathering offered different ways of marking the same death: one at the place where his journey home ended, the other before the institutions from which residents were demanding answers. [8]
 
-In New York, the immediate public response also included debate about policing. After the city announced more subway officers, advocates of increased enforcement pointed to the attack as a reason to expand patrols. Others questioned whether policing alone could address youth violence, mental health needs, or the conditions that bring children into the justice system. These arguments were larger than Liang's case. His family had not volunteered to become the subject of a policy debate. Their immediate concerns remained a dead relative, a child and mother overseas, and a prosecution that had not yet reached trial. [5][6]
+In Boston, several thousand people gathered near the Massachusetts State House and marched toward Chinatown, carrying portraits of Liang and signs demanding accountability. Andrew Zheng, a twenty-four-year-old tutor, told the Associated Press that the killing resonated because his parents were immigrants: “It could have been one of us.” Boston Mayor Michelle Wu spoke at the gathering. In downtown Los Angeles, demonstrators carried American flags and signs calling for justice and opposing anti-Asian hate. The crowd observed forty-two seconds of silence, one for each year of Liang’s life. These were not repetitions of the Brooklyn march. Local participants brought their own experiences of work, immigration, public transportation, and vulnerability to the gatherings. [8]
 
-Wu had become a public voice for the family while criminal proceedings were still in their earliest stages. He could ask for accountability, but neither he nor the demonstrators could determine the court’s eventual findings. [1][4]
+On the West Coast, thousands marched from San Francisco City Hall toward the Embarcadero. KQED reported that Civic Center Plaza filled with people carrying signs in English and Chinese. Other gatherings were organized across the Bay Area, including Oakland, San Jose, Cupertino, and Fremont. A week earlier, San Francisco residents had held a smaller vigil in Liang’s memory; now the response was part of a coordinated national day. Maggie Liang, who told KQED she was not related to Jacky but had grown up in the same village, attended with her husband. The connection she described was personal even though she was not a member of his family. [7][11][12]
 
-## After the Crossing
+The demonstrations were not limited to cities with large historic Chinatowns. Organizers published locations ranging from Anchorage to Washington, D.C., and from Detroit to Houston. Some gatherings centered on flowers, portraits, and moments of silence; others included marches and demands for changes in public safety policy. In Washington, the Associated Press interviewed demonstrators who described experiences of harassment or feeling unsafe in public. Their accounts explained why an attack thousands of miles away could become the occasion for local action, without establishing that every assault or threat had the same motive. [8][10]
 
-The march gave the family a public occasion to speak, but it did not give the case an ending. By December 11, the proceedings against the young defendants were still changing. The mayor had reported emergency visas for relatives overseas; there was no confirmed account of their arrival. The funds raised in Jacky's name were a sign of public support, not a published plan for how his family would live in the years ahead. The demonstrators had asked for action on transit safety, language access, and accountability. The longer-term results of those demands were still unknown. [4][5][6]
+The organizers' demands were broad. They wanted accountability in Liang's case, greater protection for people traveling to and from work, and a response to the fear felt by immigrant families. Some demonstrators framed the killing as part of a history of anti-Asian hostility. Yet the question of the attackers' motive remained a matter for investigation, and the criminal charges still had to be resolved in court. A nationwide day of protest demonstrated the breadth of public concern; it did not decide the evidence in any defendant's case. [8][9]
 
-Wu's prepared words at the rally did not ask the crowd to settle those questions on its own. He asked for justice without revenge. It was a request made while prosecutors were still distinguishing the alleged actions of the defendants, and while investigators had not established a hate-crime motive. The difference between what a family could demand in public and what a court could prove remained unresolved when the march ended. [2][5][6]
+## The Family Arrives
 
-When the crowd dispersed, the family’s requests remained: a fair accounting of what happened, meaningful help for those left behind, and safer travel for people whose work ended late. The march had made those requests visible. It could not answer them on its own. [2][4]
+December 12 also brought news from the family. CBS News reported that Liang's relatives had arrived in the United States ahead of his funeral, scheduled for the following Friday. President Donald Trump said he had helped arrange emergency visas and thanked Chinese President Xi Jinping for his cooperation. Earlier reports had described visas being granted without confirming the relatives' arrival. The new report changed that part of the family's situation: people who had been waiting in China could now travel to New York to mourn him together. [9]
+
+The gathering of relatives did not settle the questions raised by the marches. Liang's cousin Jimmy Wu had spoken publicly about the restaurant the two men hoped to open. Across the country, strangers had held his cousin's photograph and demanded justice. Meanwhile, the proceedings against the young defendants remained unfinished, and investigators had not established a hate-crime motive. The family would face a funeral before the courts reached their final decisions. [4][8][9]
+
+## After the Demonstrations
+
+The first march had taken people across the Brooklyn Bridge. A week later, the memorials had reached subway platforms, statehouse grounds, downtown plazas, and neighborhoods across the country. At each gathering, people could leave flowers, carry a sign, or stand silently for forty-two seconds. They could not restore the years Liang had expected to spend with his son, his mother, or the cousin with whom he hoped to run a restaurant. [8]
+
+The family's request for justice without revenge still stood alongside the demonstrators' demands for safety and accountability. As of December 12, the longer-term effects of the new patrols, the protests, and the criminal proceedings were unknown. The public response had become national. The family's work of mourning, and the institutions' work of determining responsibility, continued. [2][8][9]
 
 ---
 
@@ -83,3 +91,13 @@ When the crowd dispersed, the family’s requests remained: a fair accounting of
 6. **FOX 5 New York**, “Teen Suspects in Brooklyn Family Court After Jacky Liang Fatal Beating”, December 11, 2026. Proceedings involving minors and differences in allegations and detention decisions. https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating
 
 7. **San Francisco Chronicle**, “San Francisco Mourns NYC Subway Attack Victim”, December 2026. San Francisco vigil and participants’ responses. https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php
+
+8. **Associated Press**, Philip Marcelo and Michael Casey, “Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack,” December 12, 2026. Reported attendance, Brooklyn, Boston, Los Angeles, Washington and national gatherings. https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-612cd5e5255642b4eec070f0ac06e8a7
+
+9. **CBS News**, Mark Osborne, “Jacky Liang’s family arrives in U.S. ahead of funeral as supporters rally nationwide,” December 12, 2026. UCA estimates, family arrival and visas. https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/
+
+10. **United Chinese Americans**, “12/12 National Jacky Liang Day,” December 2026. Organizer’s city schedule and program. https://www.ucausa.org/national-rally
+
+11. **KQED**, Samantha Kennedy, “Bay Area Residents Rally for Jacky Liang and Asian Safety,” December 12, 2026. San Francisco march and participants. https://www.kqed.org/news/12113992/bay-area-residents-rally-for-jacky-liang-and-asian-safety
+
+12. **KRON4**, “Bay Area joins nationwide rallies over Jacky Liang’s death,” December 12, 2026. Bay Area locations. https://www.aol.com/articles/bay-area-joins-nationwide-rallies-024741000.html
